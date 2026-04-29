@@ -2,7 +2,6 @@
 __pycache__/
 .DS_Store
 AGENTS.md
-uv.lock
 .claude/
 .venv/
 chroma_db/
